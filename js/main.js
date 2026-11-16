@@ -3,7 +3,8 @@
 // ---- City swap (prepares for Google Ads location insertion) ----
 // ?city=Pageland        → "Pageland, SC"
 // ?loc=1025631          → same, via Google's location ID ({loc_physical_ms} in the URL suffix)
-// Anything unknown      → stays on the default (Cheraw, SC) baked into the HTML.
+// ?loc=<unknown id>     → "Your Area" (ad visitor we can't place — changed 2026-11-16)
+// No loc / city at all   → stays on the default (Cheraw, SC) baked into the HTML.
 (function () {
   var TOWNS = {
     // Google Ads geo IDs (pulled 2026-11-04) → display name
@@ -44,6 +45,9 @@
     var name = null;
     if (q.get('city')) name = BY_NAME[q.get('city').trim().toLowerCase()] || null;
     if (!name && q.get('loc')) name = TOWNS[q.get('loc').trim()] || null;
+    // Came from an ad (loc is present) but Google's location isn't a town we know → regional fallback,
+    // so a far-away searcher never sees "Cheraw". Direct visits (no loc) keep the Cheraw default.
+    if (!name && q.has('loc')) name = 'Your Area';
     if (name) {
       document.querySelectorAll('[data-city]').forEach(function (el) { el.textContent = name; });
       document.querySelectorAll('[data-city-short]').forEach(function (el) { el.textContent = name.split(',')[0]; });
