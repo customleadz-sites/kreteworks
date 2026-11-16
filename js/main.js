@@ -13,16 +13,31 @@
     '1021221': 'Monroe, NC', '1021207': 'Marshville, NC', '1020981': 'Aberdeen, NC',
     '1021312': 'Southern Pines, NC', '1021183': 'Laurinburg, NC', '1021288': 'Rockingham, NC',
     '1021348': 'Wadesboro, NC', '1021263': 'Pinehurst, NC',
+    // added 2026-11-16: towns in Florence, Dillon, Robeson and Montgomery counties (new targets)
+    '1025551': 'Florence, SC', '1025595': 'Lake City, SC', '1025670': 'Timmonsville, SC', '1025632': 'Pamplico, SC',
+    '1025588': 'Johnsonville, SC', '9259310': 'Coward, SC', '1025655': 'Scranton, SC', '1025545': 'Effingham, SC',
+    '1025536': 'Dillon, SC', '1025599': 'Latta, SC', '1025568': 'Hamer, SC', '1021195': 'Lumberton, NC',
+    '1021259': 'Pembroke, NC', '1021281': 'Red Springs, NC', '1021105': 'Fairmont, NC', '1021210': 'Maxton, NC',
+    '1021342': 'Troy, NC', '9219552': 'Biscoe, NC', '1021227': 'Mount Gilead, NC', '1021321': 'Star, NC',
+    '9226693': 'Candor, NC',
+    // added 2026-11-16: smaller towns in the original counties
+    '1025584': 'Jefferson, SC', '1025614': 'McColl, SC', '1025596': 'Lamar, SC', '1021272': 'Polkton, NC',
+    '1021133': 'Hamlet, NC', '1021094': 'Ellerbe, NC', '1021153': 'Hoffman, NC', '1021349': 'Wagram, NC',
+    '9210389': 'Laurel Hill, NC', '1021040': 'Carthage, NC', '1021285': 'Robbins, NC', '9212467': 'Vass, NC',
+    '1021034': 'Cameron, NC', '1021365': 'West End, NC', '9220398': 'Whispering Pines, NC', '9052824': 'Seven Lakes, NC',
+    '9216406': 'Pinebluff, NC', '9250792': 'Foxfire, NC',
     // counties → the main town we'd say
     '9059214': 'Chesterfield County, SC', '9059235': 'Marlboro County, SC', '9059217': 'Darlington County, SC',
     '9058791': 'Anson County, NC', '9058859': 'Richmond County, NC', '9058865': 'Scotland County, NC',
-    '9058847': 'Moore County, NC'
+    '9058847': 'Moore County, NC',
+    '9059222': 'Florence County, SC', '9059218': 'Dillon County, SC', '9058860': 'Robeson County, NC', '9058846': 'Montgomery County, NC'
   };
   var BY_NAME = {
     'cheraw': 'Cheraw, SC', 'chesterfield': 'Chesterfield, SC', 'pageland': 'Pageland, SC', 'hartsville': 'Hartsville, SC',
     'mcbee': 'McBee, SC', 'bennettsville': 'Bennettsville, SC', 'darlington': 'Darlington, SC',
     'monroe': 'Monroe, NC', 'marshville': 'Marshville, NC', 'aberdeen': 'Aberdeen, NC', 'southern pines': 'Southern Pines, NC',
-    'laurinburg': 'Laurinburg, NC', 'rockingham': 'Rockingham, NC', 'wadesboro': 'Wadesboro, NC', 'pinehurst': 'Pinehurst, NC'
+    'laurinburg': 'Laurinburg, NC', 'rockingham': 'Rockingham, NC', 'wadesboro': 'Wadesboro, NC', 'pinehurst': 'Pinehurst, NC',
+    'florence': 'Florence, SC', 'lake city': 'Lake City, SC', 'timmonsville': 'Timmonsville, SC', 'pamplico': 'Pamplico, SC', 'johnsonville': 'Johnsonville, SC', 'coward': 'Coward, SC', 'scranton': 'Scranton, SC', 'effingham': 'Effingham, SC', 'dillon': 'Dillon, SC', 'latta': 'Latta, SC', 'hamer': 'Hamer, SC', 'lumberton': 'Lumberton, NC', 'pembroke': 'Pembroke, NC', 'red springs': 'Red Springs, NC', 'fairmont': 'Fairmont, NC', 'maxton': 'Maxton, NC', 'troy': 'Troy, NC', 'biscoe': 'Biscoe, NC', 'mount gilead': 'Mount Gilead, NC', 'star': 'Star, NC', 'candor': 'Candor, NC', 'jefferson': 'Jefferson, SC', 'mccoll': 'McColl, SC', 'lamar': 'Lamar, SC', 'polkton': 'Polkton, NC', 'hamlet': 'Hamlet, NC', 'ellerbe': 'Ellerbe, NC', 'hoffman': 'Hoffman, NC', 'wagram': 'Wagram, NC', 'laurel hill': 'Laurel Hill, NC', 'carthage': 'Carthage, NC', 'robbins': 'Robbins, NC', 'vass': 'Vass, NC', 'cameron': 'Cameron, NC', 'west end': 'West End, NC', 'whispering pines': 'Whispering Pines, NC', 'seven lakes': 'Seven Lakes, NC', 'pinebluff': 'Pinebluff, NC', 'foxfire': 'Foxfire, NC'
   };
   try {
     var q = new URLSearchParams(location.search);
