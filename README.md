@@ -33,8 +33,6 @@ The ads will use `{LOCATION(City)}` in headlines. The page matches it:
   - `?city=pageland` → "Pageland, SC" (names: see `BY_NAME` in `js/main.js`)
   - `?loc=1025631` → same via Google's location ID. **Final URL suffix to set in Google Ads:**
     `loc={loc_physical_ms}` — Google fills in the searcher's physical-location ID.
-  - Fallback (2026-11-16): an ad visitor whose `loc` ID is not in `TOWNS` sees "in Your Area"; a visit with no
-    `loc` at all keeps "Cheraw, SC". `TOWNS` covers the towns + counties of all 11 targeted counties.
   - Unknown / missing → stays "Cheraw, SC" (baked into the HTML, so AdsBot sees a real page).
 - The ID → town table lives in `js/main.js` and `../google-ads/targeting/google-ads-bulk-locations.txt`
   (pulled from the API 2026-11-04). Add towns there if the location report shows new ones.
