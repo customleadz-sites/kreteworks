@@ -646,3 +646,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 800; line-height: 1.02; l
   html { scroll-behavior: auto; }
   .info-bar .dot { animation: none; }
 }
+
+/* The bottom bar's old "filler" block (.mobile-bar::after, one screen tall) made every page scroll a full blank
+   screen past the footer on phones. Removed 2026-12-08. The dark page background covers the iPhone bounce at the bottom. */
+.mobile-bar::after { content: none; }
